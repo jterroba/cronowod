@@ -1,0 +1,15 @@
+Coloca aquí los 5 archivos MP3 para el estilo de sonidos "Chiquito de la Calzada":
+
+1. tick.mp3    -> Cuenta atrás 3, 2, 1 (recomendado: clip muy corto de 0,4 - 0,8 s para que no se solapen entre segundos)
+2. work.mp3    -> Inicio de trabajo / ronda (ej. "¡Al ataquerl!", 1 - 2 s)
+3. rest.mp3    -> Inicio de descanso (ej. "¡No puedor!", 1 - 2 s)
+4. warning.mp3 -> Aviso intermedio (ej. "¡Cuidadín!" o "¡Quietorl!", 1 - 1,5 s)
+5. finish.mp3  -> Fin del WOD (ej. "¡Hasta luego Lucas!" o "¡Te das cuen!", 1,5 - 3 s)
+
+Variantes aleatorias:
+- Si añades archivos numerados como rest2.mp3, rest3.mp3, work2.mp3, tick2.mp3, warning2.mp3 o finish2.mp3 (hasta 12 por fase), sonarán de forma aleatoria junto al archivo principal.
+
+Requisitos técnicos recomendados:
+- Formato: MP3 (mono o estéreo, 44.1 kHz, 128 kbps)
+- Peso pequeño (< 100 KB por archivo para que se cachee offline al instante en la PWA)
+- Sin silencios largos al principio del audio (recortar el silencio inicial)
